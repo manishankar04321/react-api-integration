@@ -22,7 +22,3 @@ This project demonstrates how to fetch and display data in a React application u
 - LocalUserList – Displays users from local JSON file
 - UserList – Fetches users from public API
 - FakePostList – Fetches posts using Axios and supports filtering
-
-## APIs Used
-- https://jsonplaceholder.typicode.com/users
-- https://dummyjson.com/posts
